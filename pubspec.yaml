@@ -1,0 +1,27 @@
+name: meteraiku_mobile
+description: Platform mobile pembubuhan dokumen digital & manajemen e-Meterai.
+publish_to: 'none'
+version: 0.2.0
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  flutter_secure_storage: ^9.0.0
+  file_picker: ^6.2.0
+  pdfx: ^2.6.0            # render halaman PDF untuk memposisikan stempel
+  qr_flutter: ^4.1.0      # QR verifikasi pada bukti pembubuhan
+  path_provider: ^2.1.0   # lokasi simpan dokumen hasil
+  open_filex: ^4.4.0      # buka PDF hasil dengan aplikasi bawaan
+  web: ^1.0.0             # unduh PDF saat dijalankan di browser (flutter run -d chrome)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
