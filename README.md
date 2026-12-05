@@ -87,4 +87,4 @@ Interview notes (Bahasa Indonesia): [docs/interview/flutter-client.md](docs/inte
 
 ## Git workflow
 
-`main` (releasable) · `develop` (integration) · `feature/*` merged with `--no-ff` · [Conventional Commits](https://www.conventionalcommits.org/).
+`master` (releases) · `qa` (testing) · `dev` (integration) · `feature/<name>` from `dev`, merged with `--no-ff` · [Conventional Commits](https://www.conventionalcommits.org/).
